@@ -1,0 +1,21 @@
+{
+  "name": "local-shopify-agent",
+  "interface": {
+    "displayName": "Local Shopify Agent"
+  },
+  "plugins": [
+    {
+      "name": "shopify-agent",
+      "source": {
+        "source": "local",
+        "path": "./plugins/shopify-agent"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
+

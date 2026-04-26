@@ -1,0 +1,39 @@
+{
+  "name": "shopify-agent",
+  "version": "0.1.0",
+  "description": "Codex workflows for Shopify CLI app, theme, extension, and Hydrogen development.",
+  "author": {
+    "name": "Local",
+    "email": "local@example.com",
+    "url": "https://github.com/"
+  },
+  "homepage": "https://shopify.dev/docs/api/shopify-cli",
+  "repository": "https://github.com/",
+  "license": "MIT",
+  "keywords": [
+    "shopify",
+    "cli",
+    "codex",
+    "agent"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Shopify Agent",
+    "shortDescription": "Work safely in Shopify CLI projects.",
+    "longDescription": "Adds Shopify CLI project detection, command workflows, validation habits, and Windows-friendly shell guidance for Codex.",
+    "developerName": "Local",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://shopify.dev/docs/api/shopify-cli",
+    "defaultPrompt": [
+      "Inspect this Shopify project.",
+      "Generate a Shopify app extension.",
+      "Run Shopify validation checks."
+    ],
+    "brandColor": "#008060"
+  }
+}
+
